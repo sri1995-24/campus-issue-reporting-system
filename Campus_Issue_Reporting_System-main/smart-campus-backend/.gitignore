@@ -1,0 +1,19 @@
+# Node dependencies
+node_modules/
+
+# Environment configuration
+.env
+.env.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Uploads directory
+uploads/*
+!uploads/.gitkeep
+
+# Operating System files
+.DS_Store
+Thumbs.db
